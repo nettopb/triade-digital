@@ -29,10 +29,10 @@
 
 | Marco | Prazo | Entrega |
 |---|---|---|
-| Marco 1 | 02/12/2026, 19h | Kanban/backlog, repositório, ADR e wireframes de baixa/média fidelidade; validação de arquitetura e backlog. |
-| Marco 2 | 13/01/2027, 19h | CRUD funcional, banco estruturado, documentação da API e métricas da sprint. |
-| Marco 3 | 17/02/2027, 19h | Aplicação integrada, regras avançadas, pipeline de deploy e relatório de testes de aceitação. |
-| Marco 4 | 17/03/2027, 19h | URL de produção em nuvem, demonstração de 3–5 minutos, manuais e documentação final. |
+| Marco 1 | 02/12/2026, 19h | Kanban/backlog com histórias por sprint e Story Points; repositório com README, CONTRIBUTING e GitFlow; ADR com justificativa e C4 simplificado; wireframes vinculados a personas e cenários. |
+| Marco 2 | 13/01/2027, 19h | CRUD executável local/dev; migrations e seeds; coleção Postman/Bruno ou Swagger OpenAPI funcional; relatório Burndown/Kanban com evidências reais de commits e PRs de todos os integrantes. |
+| Marco 3 | 17/02/2027, 19h | Aplicação integrada com regras avançadas e módulos funcionais pertinentes; pipeline automático de deploy staging/preview; relatório de testes com checklist dos critérios de aceite das histórias do MVP. |
+| Marco 4 | 17/03/2027, 19h | URL pública operacional em produção; vídeo/pitch de 3–5 minutos com BRD, solução, demonstração e impacto; README completo e manual de instalação/uso; relatório individual de atividades extensionistas com horas e contribuições. |
 
 ## Observações
 
