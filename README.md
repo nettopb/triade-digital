@@ -40,8 +40,7 @@ O ambiente local inicial será XAMPP com PHP e MySQL. Dados utilizados durante o
 
 ## Organização da equipe
 
-- **Responsável:** Paulo Bezerra Netto.
-- **Segundo integrante indicado:** Fabrício Melo.
+**Grupo:** Paulo Bezerra Netto e Fabrício Melo.
 
 As atividades, decisões e entregas serão acompanhadas por meio do backlog e quadro Kanban versionados no GitHub.
 
