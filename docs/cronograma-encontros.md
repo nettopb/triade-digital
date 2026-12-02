@@ -1,6 +1,6 @@
 # Cronograma de encontros — Tríade Digital
 
-**Grupo:** Paulo Bezerra Netto e Fabrício Melo.
+**Grupo:** Paulo Bezerra Netto, Fabrício Melo e Hailton.
 **Fonte:** cronograma de encontros informado para o projeto e planilha de distribuição de projetos/equipes: [Planilha da turma](https://docs.google.com/spreadsheets/d/19N_xT69Wp7NZaYlquwJod2IUwW9ilVXkde3L0zWF3SA/edit?gid=0#gid=0).
 
 ## Encontros
