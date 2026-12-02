@@ -1,7 +1,6 @@
 # Cronograma de encontros — Tríade Digital
 
-**Responsável:** Paulo Bezerra Netto.  
-**Segundo integrante indicado:** Fabrício Melo.
+**Grupo:** Paulo Bezerra Netto e Fabrício Melo.
 **Fonte:** cronograma de encontros informado para o projeto e planilha de distribuição de projetos/equipes: [Planilha da turma](https://docs.google.com/spreadsheets/d/19N_xT69Wp7NZaYlquwJod2IUwW9ilVXkde3L0zWF3SA/edit?gid=0#gid=0).
 
 ## Encontros
