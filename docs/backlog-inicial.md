@@ -31,14 +31,21 @@ A visão do produto deve contemplar as funcionalidades da descrição-base. A pr
 
 **Posição em 02/12/2026:** documentação elaborada; validação de regras e apresentação ainda pendentes. A conclusão dos itens documentais não representa implementação ou aprovação docente.
 
+- [x] Mapear histórias por sprint e estimar Story Points (proposta).
+- [x] Documentar CONTRIBUTING e GitFlow adaptado.
+- [x] Complementar ADR com C4 simplificado e wireframes com personas/cenários.
+- [ ] Validar estimativas, capacidade, configuração efetiva do GitFlow e quadro Kanban.
+
+[Histórias e sprints](historias-usuario-sprints.md)
+
 ## Marco 2 — 13/01/2027 às 19h
 
 - [ ] Criar estrutura MVC em PHP.
-- [ ] Configurar conexão MySQL via PDO.
+- [ ] Configurar conexão MySQL via PDO e criar migrations e seeds reproduzíveis.
 - [ ] Implementar primeiro CRUD funcional, priorizando autenticação, autorização e cadastros necessários.
 - [ ] Implementar primeira versão do diário de classe e frequência.
-- [ ] Documentar endpoints/contratos da API, se aplicável.
-- [ ] Registrar evidências e métricas da sprint.
+- [ ] Entregar documentação funcional da API (Postman/Bruno ou Swagger OpenAPI).
+- [ ] Produzir relatório Burndown/Kanban com evidências reais de commits e Pull Requests de todos os integrantes.
 
 ## Marco 3 — 17/02/2027 às 19h
 
@@ -47,16 +54,16 @@ A visão do produto deve contemplar as funcionalidades da descrição-base. A pr
 - [ ] Implementar autorização por perfil e escopo de escola/turma.
 - [ ] Implementar relatórios e controles de dados agregados/anonimizados.
 - [ ] Avançar nos módulos de chat, fórum e boletim PDF conforme priorização e capacidade.
-- [ ] Configurar pipeline de publicação.
-- [ ] Executar e documentar testes de aceitação, incluindo testes de acesso indevido.
+- [ ] Configurar pipeline automático de publicação em staging/preview.
+- [ ] Executar testes e entregar checklist de critérios de aceite das histórias do MVP, incluindo acesso indevido.
 
 ## Marco 4 — 17/03/2027 às 19h
 
-- [ ] Publicar aplicação em ambiente de nuvem.
-- [ ] Preparar demonstração de 3 a 5 minutos.
+- [ ] Publicar aplicação em nuvem com URL pública operacional, sem erros impeditivos.
+- [ ] Gravar vídeo/pitch de 3 a 5 minutos: problema (BRD), solução, demonstração ao vivo e impacto comunitário.
 - [ ] Elaborar manual de instalação e manual do usuário.
-- [ ] Consolidar documentação técnica.
-- [ ] Elaborar relatório de extensão conforme as orientações acadêmicas aplicáveis à equipe.
+- [ ] Completar README com instruções de instalação e execução e consolidar documentação técnica.
+- [ ] Elaborar relatório individual de atividades extensionistas, atestando horas e contribuições reais de cada aluno.
 
 ## Fluxo Kanban
 
