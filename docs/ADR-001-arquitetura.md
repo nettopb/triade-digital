@@ -20,3 +20,16 @@
 | PHP/PDO com MVC | Proposta selecionada: separação de responsabilidades e desenvolvimento incremental compatível com o contexto acadêmico. |
 
 A comparação é uma justificativa técnica retrospectiva da revisão, não registro de testes de desempenho. A decisão permanece sujeita à validação docente.
+
+## C4 simplificado — contexto e contêineres
+
+~~~mermaid
+flowchart TD
+  U[Professor / Coordenação / Direção / Secretaria / Gestão] -->|HTTPS em produção| W[Aplicação web PHP MVC / Apache]
+  R[Estudantes e responsáveis - acesso a validar] --> W
+  W -->|PDO / consultas parametrizadas| D[(MySQL)]
+  G[GitHub - código versionado] -. pipeline previsto Marco 3 .-> H[Hospedagem staging / produção]
+  H -. executa .-> W
+~~~
+
+Local: navegador → Apache/PHP no XAMPP → MySQL. Produção: hospedagem PHP/MySQL com HTTPS, credenciais externas ao repositório e acesso restrito ao banco. Provedor e pipeline ainda não definidos; diagrama representa arquitetura proposta, não infraestrutura implantada.
