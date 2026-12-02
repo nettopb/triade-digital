@@ -296,3 +296,5 @@ Não foi definida fila de mensagens nem promessa de resposta posterior. A Secret
 7. Quais etapas e estados serão utilizados no acompanhamento da busca ativa?
 8. Quais técnicas e limiares mínimos serão adotados para anonimização e prevenção de reidentificação?
 9. A frequência será diária ou por aula/horário e quais situações serão aceitas?
+
+**Complementos da próxima revisão:** telas específicas de notas, conteúdos, ocorrências, boletim PDF, transferência, administração de usuários e acesso de estudantes/responsáveis, após validação das respectivas permissões. Convites ao fórum não ampliam autorizações de acesso a dados pessoais.
