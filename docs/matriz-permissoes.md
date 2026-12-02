@@ -19,7 +19,7 @@ Esta matriz consolida as regras informadas para os cinco perfis. O controle deve
 | Painel de evasão/busca ativa | Não definido | Sim, escopo da escola | Indicadores consolidados, conforme relatório | Não | Somente indicadores agregados/anonimizados |
 | Relatórios | Frequência, notas, conteúdos e ocorrências das próprias turmas | Frequência, faltas, alertas, justificativas e busca ativa da escola | Indicadores consolidados da escola e engajamento | Dados cadastrais, matrícula, frequência consultável e boletins | Indicadores agregados/anonimizados por escola/região/rede |
 | Exportar dados | Não definido | Não definido | Não definido | Não definido | Sim, somente agregados/anonimizados |
-| Fórum de estudos | Participa se convidado; criador modera suas discussões (convites, remoções, ocultação/reativação e encerramento) | Participa se convidada; criador modera suas discussões | Participa se convidada; criador modera suas discussões | Participa se convidada; criador modera suas discussões | Participa se convidada; criador modera suas discussões |
+| Fórum de estudos | Participa se convidado; criador modera suas discussões (convites, remoções, ocultação/reativação e encerramento) | Participa se convidada; criador modera suas discussões | Participa se convidada; criador modera suas discussões | Participa se convidada; criador modera suas discussões | Não autorizado por padrão; acesso restrito a dados agregados/anonimizados |
 | Emitir boletim PDF | Não definido | Não definido | Não definido | Sim | Não |
 
 ## 2. Regras obrigatórias já definidas
@@ -63,3 +63,5 @@ Esta matriz consolida as regras informadas para os cinco perfis. O controle deve
 - Como será realizado o convite ao fórum e quais controles o moderador terá?
 - Quais perfis podem administrar turmas e matrículas?
 - Quem pode emitir relatórios/exportações não anonimizados nos perfis escolares, respeitando as permissões já definidas?
+
+- Definir autenticação e permissões de estudantes e responsáveis; convites não substituem autorização por perfil e escopo.
