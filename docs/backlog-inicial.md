@@ -2,8 +2,7 @@
 
 ## Organização da equipe
 
-- **Responsável:** Paulo Bezerra Netto.
-- **Segundo integrante indicado:** Fabrício Melo.
+**Grupo:** Paulo Bezerra Netto e Fabrício Melo.
 
 
 A visão do produto deve contemplar as funcionalidades da descrição-base. A priorização abaixo organiza as entregas acadêmicas, mas não elimina funcionalidades do escopo pretendido.
