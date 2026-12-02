@@ -59,4 +59,16 @@ Ao final de cada ciclo, registrar:
 Registrar métricas do fluxo da equipe com cautela; um único ciclo ainda não permite estabelecer uma velocidade estável.
 
 
-**Balanço em 02/12/2026:** 7 itens documentais concluídos, 1 em revisão e 1 em andamento. Conclusão documental não equivale à homologação docente. Esforço real não registrado. O quadro é mantido em Markdown; não há confirmação de quadro interativo no GitHub Projects.
+**Balanço anterior à ampliação dos critérios em 02/12/2026:** 7 itens documentais concluídos, 1 em revisão e 1 em andamento. Conclusão documental não equivale à homologação docente. Esforço real não registrado. O quadro é mantido em Markdown; não há confirmação de quadro interativo no GitHub Projects.
+
+## Adequação aos critérios detalhados
+
+| ID | Tarefa adicional | Estado |
+|---|---|---|
+| M1-10 | Histórias por sprint e Story Points | Em revisão/teste |
+| M1-11 | CONTRIBUTING e política GitFlow | Concluído (documentação) |
+| M1-12 | Diagrama C4 simplificado | Em revisão/teste |
+| M1-13 | Personas e cenários vinculados aos wireframes | Em revisão/teste |
+| M1-14 | Validar quadro Kanban e configuração efetiva do GitFlow | A fazer |
+
+[Histórias de usuário por sprint](historias-usuario-sprints.md). O quadro anterior não representa percentual de atendimento dos novos critérios. Proteções de branch, quadro interativo e homologação não confirmados.
