@@ -343,7 +343,7 @@ erDiagram
 - Professor e coordenação podem corrigir frequência já lançada, respeitando o escopo previsto. Secretaria apenas consulta; direção não altera.
 - Cada correção gera AUDITORIA_FREQUENCIA com valor anterior, valor novo, usuário, data/hora e motivo, sem apagar o histórico.
 - JUSTIFICATIVA registra data inicial, duração em dias corridos, data final calculada e descrição. A aplicação consulta DIA_CALENDARIO e associa a justificativa somente às datas letivas com frequência prevista.
-- Não se criam registros de frequência em fins de semana, feriados ou dias sem aula.
+- Não se criam registros de frequência em dias sem atividade escolar prevista, inclusive fins de semana e feriados sem aula.
 - A frequência mantém a turma original associada ao registro histórico.
 - NOTA, CONTEUDO_AULA e OCORRENCIA representam as informações do diário de classe previstas no RF14; o professor opera somente nas próprias turmas, e as demais consultas seguem as permissões institucionais.
 
@@ -403,3 +403,5 @@ erDiagram
 ## 6. Próxima etapa
 
 Após a validação das regras e das decisões pendentes, detalhar tipos, chaves, índices e restrições, produzir o modelo lógico definitivo e elaborar o script SQL. Não utilizar dados reais de menores no ambiente acadêmico sem autorização institucional e controles adequados de privacidade e segurança.
+
+**Complementos para validação antes do SQL:** autenticação de responsáveis e estudantes, destinatários de comunicados e leituras pendentes, respostas encadeadas do fórum, auditoria de matrículas e permissões e granularidade da frequência (dia ou aula).
