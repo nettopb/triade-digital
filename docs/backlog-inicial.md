@@ -2,7 +2,7 @@
 
 ## Organização da equipe
 
-**Grupo:** Paulo Bezerra Netto e Fabrício Melo.
+**Grupo:** Paulo Bezerra Netto, Fabrício Melo e Hailton.
 
 
 A visão do produto deve contemplar as funcionalidades da descrição-base. A priorização abaixo organiza as entregas acadêmicas, mas não elimina funcionalidades do escopo pretendido.
