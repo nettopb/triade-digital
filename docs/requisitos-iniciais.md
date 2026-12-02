@@ -136,6 +136,8 @@ Este catálogo é uma proposta inicial de indicadores usuais para atender à ori
 5. **Dados anonimizados:** definir técnica de anonimização, limiar mínimo de agregação e prevenção de reidentificação em grupos pequenos.
 6. **Administração de usuários:** definir quem cria, bloqueia e atribui perfis e vínculos institucionais.
 
+7. **Acesso externo:** definir autenticação e permissões de estudantes e responsáveis. A participação no fórum não pode ampliar o acesso da Gestão da Secretaria de Educação a dados identificáveis.
+
 ## 9. Priorização e escopo
 
 A descrição do projeto apresenta as funcionalidades listadas neste documento como parte da solução pretendida. A divisão entre MVP, entregas posteriores e itens demonstrativos deverá ser feita no backlog, considerando os marcos acadêmicos, a capacidade da equipe e a priorização das entregas. Não se deve excluir uma funcionalidade da visão do produto apenas por ela não entrar na primeira entrega.
