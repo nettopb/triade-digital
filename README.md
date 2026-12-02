@@ -24,7 +24,7 @@ Desenvolver uma plataforma web que facilite o registro e a consulta de informaç
 - Comunicados escolares
 - Painel e relatórios básicos
 
-Funcionalidades como chat em tempo real, notificações push e integrações externas ficam fora do MVP e poderão ser avaliadas como evoluções futuras.
+Chat web e fórum integram a visão completa do produto e serão tratados em etapas posteriores ao núcleo inicial. Notificações push e integrações externas não fazem parte do MVP.
 
 ## Perfis previstos
 - Professor
@@ -38,13 +38,12 @@ Os níveis de acesso e as permissões serão detalhados nos requisitos e impleme
 ## Ambiente de desenvolvimento
 O ambiente local inicial será XAMPP com PHP e MySQL. Dados utilizados durante o desenvolvimento acadêmico deverão ser fictícios. O uso de dados reais de estudantes dependerá da implementação e validação dos controles de segurança, privacidade, autorização e auditoria aplicáveis.
 
-## Organização do desenvolvimento
 ## Organização da equipe
 
 - **Responsável:** Paulo Bezerra Netto.
 - **Segundo integrante indicado:** Fabrício Melo.
 
-As atividades, decisões e entregas serão acompanhadas por meio de issues, backlog e quadro Kanban no GitHub.
+As atividades, decisões e entregas serão acompanhadas por meio do backlog e quadro Kanban versionados no GitHub.
 
 ## Marcos acadêmicos
 - Marco 1 — 02/12/2026: planejamento, repositório, ADR e wireframes.
@@ -59,4 +58,4 @@ As atividades, decisões e entregas serão acompanhadas por meio de issues, back
 - [Kanban do Marco 1](docs/kanban-marco-1.md)
 
 ## Status
-Repositório reiniciado. A estrutura de código será criada a partir da definição dos requisitos e da arquitetura PHP.
+Em 02/12/2026, os artefatos de planejamento do Marco 1 estão elaborados na branch `dev`, aguardando validação docente. A implementação do código e do banco será iniciada no Marco 2.
