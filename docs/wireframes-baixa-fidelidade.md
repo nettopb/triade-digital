@@ -298,3 +298,18 @@ Não foi definida fila de mensagens nem promessa de resposta posterior. A Secret
 9. A frequência será diária ou por aula/horário e quais situações serão aceitas?
 
 **Complementos da próxima revisão:** telas específicas de notas, conteúdos, ocorrências, boletim PDF, transferência, administração de usuários e acesso de estudantes/responsáveis, após validação das respectivas permissões. Convites ao fórum não ampliam autorizações de acesso a dados pessoais.
+
+## 16. Rastreabilidade por persona e cenário de uso
+
+| Persona | Cenário | Fluxo de telas | História |
+|---|---|---|---|
+| Professor Ricardo | Chamada rápida | Login → Painel → Turmas → Frequência → Salvar | US01 |
+| Coordenadora Márcia | Três faltas consecutivas | Login → Painel → Alertas → Busca ativa | US02 |
+| Secretária Camila | Atualização cadastral | Login → Alunos → Cadastro/edição → Salvar | US04 |
+| Professor Ricardo / Coordenação | Correção de frequência | Turmas → Consulta → Correção → Justificativa | US06 |
+| Diretor Otávio | Comunicação institucional | Painel → Comunicados → Publicação → Leituras | US07 |
+| Analista Elena | Indicadores educacionais | Login → Painel → Relatórios agregados | US09 |
+| Responsável (perfil a validar) | Atendimento escolar | Chat → Verificação de horário → Atendimento ou resposta automática | US11 |
+| Participante convidado | Orientação de estudos | Fórum → Discussão autorizada → Mensagens | US12 |
+
+Fluxos conceituais de baixa fidelidade, sem protótipo navegável ou teste de usabilidade executado. Histórias e permissões ainda sujeitas à validação.
