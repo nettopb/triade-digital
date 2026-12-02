@@ -1,7 +1,7 @@
 # Kanban — Marco 1
 
 **Projeto:** Tríade Digital  
-**Grupo:** Paulo Bezerra Netto e Fabrício Melo.
+**Grupo:** Paulo Bezerra Netto, Fabrício Melo e Hailton.
 **Prazo do marco:** 02/12/2026, às 19h  
 **Branch de trabalho:** `dev`
 
