@@ -10,13 +10,13 @@ A visão do produto deve contemplar as funcionalidades da descrição-base. A pr
 
 ## Marco 1 — 02/12/2026 às 19h
 
-- [ ] Consolidar problema, público-alvo e visão do produto.
-- [ ] Revisar requisitos funcionais e não funcionais.
+- [x] Consolidar problema, público-alvo e visão do produto.
+- [x] Revisar requisitos funcionais e não funcionais.
 - [ ] Validar matriz de permissões e regras de negócio.
-- [ ] Registrar e revisar ADR de arquitetura.
-- [ ] Elaborar e revisar wireframes de baixa fidelidade para os módulos previstos.
-- [ ] Organizar backlog e quadro Kanban.
-- [ ] Definir entidades, relacionamentos e modelo conceitual do banco.
+- [x] Registrar e revisar ADR de arquitetura.
+- [x] Elaborar e revisar wireframes de baixa fidelidade para os módulos previstos.
+- [x] Organizar backlog e quadro Kanban.
+- [x] Definir entidades, relacionamentos e modelo conceitual do banco.
 - [ ] Revisar documentação e preparar apresentação.
 
 ### Artefatos do Marco 1
@@ -28,6 +28,8 @@ A visão do produto deve contemplar as funcionalidades da descrição-base. A pr
 - [Modelo inicial de dados](modelo-dados-inicial.md)
 - [Kanban do Marco 1](kanban-marco-1.md)
 - [Cronograma de encontros e marcos](cronograma-encontros.md)
+
+**Posição em 02/12/2026:** documentação elaborada; validação de regras e apresentação ainda pendentes. A conclusão dos itens documentais não representa implementação ou aprovação docente.
 
 ## Marco 2 — 13/01/2027 às 19h
 
