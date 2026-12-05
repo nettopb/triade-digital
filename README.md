@@ -61,3 +61,6 @@ As atividades, decisões e entregas serão acompanhadas por meio do backlog e qu
 
 ## Status
 Em 02/12/2026, os artefatos de planejamento do Marco 1 estão em adequação aos critérios detalhados na branch `dev`, aguardando validação docente. A implementação do código e do banco será iniciada no Marco 2.
+
+## V0.1.0 — demonstração navegável
+Requisitos validados conforme relato do grupo em 04/12/2026. Código inicial em desenvolvimento na branch feature/estrutura-inicial. [Instruções de execução](docs/execucao-v0.1.0.md). Dados fictícios; sem autenticação, banco ou persistência nesta versão.
