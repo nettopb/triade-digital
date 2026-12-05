@@ -9,3 +9,8 @@ Thumbs.db
 *.log
 /storage/logs/*
 !/storage/logs/.gitkeep
+
+/.env
+/config/local.php
+/vendor/
+*.log
